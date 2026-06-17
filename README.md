@@ -78,7 +78,7 @@ streamlit run streamlit_run.py
 
 ---
 ### 📊 **Streamlit Frontend**
-<img width="954" alt="Capture1234" src="https://github.com/user-attachments/assets/2cdd8f8a-906d-46f7-9954-db8f203430d6" />
+
 - **Real-Time Intrusion Detection**: Detects objects using YOLO and triggers alerts when specific objects enter a restricted area.
 - **Restricted Area**: Defines a central restricted area to monitor violations.
 - **Sound Alerts**: Triggers sound alerts when an object enters the restricted area.
@@ -94,12 +94,6 @@ Once both servers are running, open the **Streamlit dashboard** in your browser 
 
 ---
 
-## 💡 **Contribute & Connect**
-
-- 💻 **Fork & Customize**: Improve and adapt this project for your needs.
-- 📩 **Feedback & Suggestions**: Always welcome!
-
-🚀 **Made with ❤️ by ApyCoder**
 
 ---
 
